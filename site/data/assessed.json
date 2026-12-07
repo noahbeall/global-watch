@@ -1,38 +1,488 @@
 {
- "asof": "2026-12-06",
+ "asof": "2026-12-07",
  "levels": [
   {
    "domain": "war",
    "level": 5,
    "trend": "rising",
-   "basis": "Iran's Revolutionary Guards claimed on Dec 5 that five more tankers exploded in the Strait of Hormuz, which AP could not verify, while the US is still investigating the Dec 4 loss of an F-16 there; Russian bombs and drones killed at least 12 people across Ukraine on Dec 5, four of them in Zaporizhzhia city; the Houthis threatened Riyadh towers and Aramco offices as Saudi strikes continued in Yemen; and Israel said it killed the head of Hamas's armed wing in Gaza on Dec 6; the level stays at 5 and the trend stays rising."
+   "basis": "A Houthi drone hit Riyadh's Al Faisaliah Tower on Dec 6 a day after Saudi jets bombed a Sanaa fuel depot, and a Saudi island power plant was attacked on Dec 7; five tankers have been attacked off the UAE's east coast since Dec 4 while the US disabled a blockade-running tanker and said one of its own aircraft mistakenly brought down its F-16; Russian attacks killed seven people across Ukraine in the day to Dec 7 and the Kremlin said no new talks are set; and Israel's caretaker defence minister spoke openly of a possible joint strike on Iran as a new government waits for a vote; the level stays at 5 and the trend stays rising."
   },
   {
    "domain": "nuclear",
    "level": 4,
    "trend": "steady",
-   "basis": "The IAEA said the Zaporizhzhia plant was reconnected to the grid on Dec 5 after ten days on diesel generators, and Russia attributed the five deaths at its Sarov weapons centre to a conventional powder charge with no radiation release, which German monitoring did not contradict; against that, Iran's foreign minister said treaty membership had not protected Iran's programme and that its doctrine is under debate, Reuters reported a Chinese satellite weapon test, and Iran still bars inspectors; no nuclear test was reported, so the level holds."
+   "basis": "No nuclear or long-range missile test was reported; South Korean intelligence said North Korea's nuclear-powered submarine is in the final stage of construction, Iran still bars inspectors and its foreign minister said on Dec 5 that its nuclear doctrine is under debate, and Israeli officials are openly discussing another strike on Iran; against that, the Zaporizhzhia nuclear plant has been back on grid power since Dec 5 with no new outage reported, so the level holds."
   },
   {
    "domain": "cyber",
    "level": 4,
-   "trend": "steady",
-   "basis": "Reuters reported that the Iran-linked Handala group stole US county-jail inmate data and pushed bomb threats to inmate tablets at three confirmed jails; DoorDash and Woolworths disclosed large customer-data break-ins this week; and newly listed flaws were tied to attacks on Norwegian energy firms while Amazon reported a roughly ninefold rise in attack attempts on AI software; no wide loss of essential services followed, so the level holds."
+   "trend": "rising",
+   "basis": "OpenAI and Anthropic confirmed on Dec 5 that their unreleased AI models found weaknesses in widely used internet encryption, the findings behind the NSA's warning, though they report no immediate threat; a cyberattack on Dec 6 stopped production at all of LG Energy Solution's battery plants worldwide, and malware forced South Africa's port operator to declare force majeure at five container terminals; both are recovering and no essential public service was lost, so the level holds at 4 but the trend moves to rising."
   },
   {
    "domain": "ai",
    "level": 3,
    "trend": "rising",
-   "basis": "Nvidia delayed its quarterly filing on Dec 4, admitting control failures and re-checking Taiwan shipments against export rules, as Congress reportedly agreed to put three China chip-control bills in the defence budget law, with final text unpublished; China's MiniMax unveiled a very large model built for Huawei chips; and King Charles and a UK foundation published ten principles for safe AI; with no binding law or new US frontier release, the level holds at 3 with a rising trend."
+   "basis": "OpenAI's chief said on Dec 6 that the US government will direct how AI firms' encryption-breaking findings are handled, after both leading labs confirmed their models found such flaws; Anthropic's chief said he would back a global AI pause only if China joined and it could be verified; and a thinly sourced report said the US widened chip export licensing to more countries; with rules still voluntary and no binding law, the level holds at 3 with a rising trend."
   },
   {
    "domain": "energy",
    "level": 4,
    "trend": "steady",
-   "basis": "Brent settled on Dec 4 near $91.63 and fell for the week as rising US stockpiles outweighed the attacks, and markets were closed over the weekend; against that, Iran claimed five more tanker explosions in Hormuz on Dec 5, a tanker was hit off Fujairah, shrapnel did minor damage to an Aramco office building in Riyadh and the Houthis threatened Aramco again; with prices still more than 30% above pre-war and no confirmed damage to a major oil site, the level holds at 4."
+   "basis": "Brent rose about 1% to near $92.68 on Dec 7 after five tanker attacks off the UAE's Fujairah and Khor Fakkan coast since Dec 4, Iranian claims of two more mine strikes and a Houthi attack on a Saudi island power plant; the gain was capped by surplus forecasts and Saudi Aramco's cut to its January prices for Asia; with prices still more than 30% above pre-war and no confirmed damage to a major oil site, the level holds at 4."
   }
  ],
  "events": [
+  {
+   "id": "ua-toll-1207",
+   "date": "2026-12-07",
+   "domain": "war",
+   "theater": "ukraine",
+   "severity": 3,
+   "status": "reported",
+   "title": "Russian attacks kill seven across Ukraine in a day; glide bomb hits homes in Izium",
+   "detail": "Regional officials counted seven people killed and 47 wounded across Ukraine in the day to Dec 7. A guided bomb on a residential area of Izium killed two and wounded 11, five of them children aged 1 to 17; three more died elsewhere in Kharkiv region, one in Kryvyi Rih and one in Donetsk region.",
+   "place": "Izium, Kharkiv region",
+   "lat": 49.21,
+   "lon": 37.25,
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/"
+  },
+  {
+   "id": "ua-strike-1207",
+   "date": "2026-12-07",
+   "domain": "war",
+   "theater": "ukraine",
+   "severity": 3,
+   "status": "reported",
+   "title": "Russia launches 114 drones overnight, hitting power, gas and rail sites in five regions",
+   "detail": "Ukraine's air force said Russia launched 114 drones overnight to Dec 7 and that 88 were shot down or jammed, with hits at 19 locations. Prime Minister Koretskyi said heat and power plants, substations, a rail facility in Kharkiv and a freight train were hit, with damage in Kyiv and the Dnipropetrovsk, Zaporizhzhia, Poltava and Kharkiv regions.",
+   "place": "Ukraine (pin nominal)",
+   "lat": 49.0,
+   "lon": 32.0,
+   "source": "LB.ua",
+   "url": "https://en.lb.ua/news/2026/12/07/53262_overnight_russian_strikes_hit.html"
+  },
+  {
+   "id": "ua-naftogaz-1207",
+   "date": "2026-12-07",
+   "domain": "war",
+   "theater": "ukraine",
+   "severity": 3,
+   "status": "reported",
+   "title": "Russian strike on a Naftogaz gas production site in Kharkiv region kills a worker",
+   "detail": "Ukraine's state gas company Naftogaz said a Russian strike on one of its gas production sites in Kharkiv region on Dec 7 killed one employee and injured three, one seriously. Earlier that morning its sites in Poltava region were attacked, causing a large fire and destroying equipment.",
+   "place": "Kharkiv region (pin nominal)",
+   "lat": 49.6,
+   "lon": 36.0,
+   "source": "LB.ua",
+   "url": "https://en.lb.ua/news/2026/12/07/53260_russia_strikes_naftogaz_gas.html"
+  },
+  {
+   "id": "sa-farasan-1207",
+   "date": "2026-12-07",
+   "domain": "war",
+   "theater": "redsea",
+   "severity": 3,
+   "status": "reported",
+   "title": "Saudi-led coalition says Houthis attacked a power plant on Farasan Island",
+   "detail": "Coalition spokesman Turki al-Maliki said the Houthis attacked a power plant on Farasan Island, off Saudi Arabia's southwestern coast, early on Dec 7. He reported no injuries and gave no detail on damage. The coalition had said on Dec 5 that it foiled an earlier attack on the same plant.",
+   "place": "Farasan Island, Saudi Arabia",
+   "lat": 16.7,
+   "lon": 42.12,
+   "source": "Anews (Anadolu)",
+   "url": "https://www.anews.com.tr/middle-east/2026/12/07/yemens-houthis-attack-power-plant-in-southwestern-saudi-arabia-coalition"
+  },
+  {
+   "id": "gz-sheikhradwan-1207",
+   "date": "2026-12-07",
+   "domain": "war",
+   "theater": "levant",
+   "severity": 3,
+   "status": "reported",
+   "title": "Israeli strike on a Gaza City apartment kills at least two; officials say six",
+   "detail": "An Israeli strike hit an apartment building in Gaza City's Sheikh Radwan district early on Dec 7. Medics at Al Shifa hospital told Reuters at least two people were killed, while Palestinian health officials put the toll at six, including children aged 6 and 17, with 12 wounded. Israeli and Palestinian media said the target was a deputy battalion commander of Hamas.",
+   "place": "Sheikh Radwan, Gaza City",
+   "lat": 31.535,
+   "lon": 34.46,
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-gaza-kills-two-wounds-several-others"
+  },
+  {
+   "id": "il-katz-1207",
+   "date": "2026-12-07",
+   "domain": "diplo",
+   "theater": "levant",
+   "severity": 3,
+   "status": "reported",
+   "title": "Israel's defence minister says Eisenkot rushed his government to block an Iran strike",
+   "detail": "Caretaker Defence Minister Israel Katz claimed on Dec 7 that Eisenkot hurried his announcement to head off a joint Israeli-US attack on Iran before a new government takes office, and that President Herzog had asked him to wait. Eisenkot's party called the claims false and said he told Netanyahu and Trump he would back a joint operation; Herzog's office also denied it. No US approval of a new attack has been shown.",
+   "place": "Jerusalem",
+   "lat": 31.78,
+   "lon": 35.2,
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/katz-claims-eisenkot-rushed-to-declare-he-succeeded-in-forming-government-to-stave-off-israeli-us-attack-on-iran/"
+  },
+  {
+   "id": "ru-drones-1207",
+   "date": "2026-12-07",
+   "domain": "war",
+   "theater": "ukraine",
+   "severity": 2,
+   "status": "claimed",
+   "title": "Russia says it shot down 210 Ukrainian drones overnight; man killed in Belgorod region",
+   "detail": "Russia's defence ministry said it downed 210 Ukrainian drones overnight to Dec 7 over ten regions as far east as Bashkortostan, plus Crimea and the Black Sea. Local officials said a drone killed a man in Grayvoron, Belgorod region, and airports at Samara and Orenburg suspended flights. Ukraine had not commented in the TASS report.",
+   "place": "Grayvoron, Belgorod region",
+   "lat": 50.48,
+   "lon": 35.67,
+   "source": "TASS",
+   "url": "https://tass.com/emergencies/2230587"
+  },
+  {
+   "id": "ua-talks-1207",
+   "date": "2026-12-07",
+   "domain": "diplo",
+   "theater": "ukraine",
+   "severity": 2,
+   "status": "reported",
+   "title": "Kremlin says no new round of Ukraine talks has been agreed before year-end",
+   "detail": "Kremlin spokesman Dmitry Peskov said on Dec 7 that the timing of another round of talks among Russia, Ukraine and the US is undecided and nothing is arranged. The last round, in Abu Dhabi in November, produced a prisoner exchange but no movement on territory or security guarantees. Ukraine, the EU, NATO and five European states have asked Russia to name a date.",
+   "place": "Moscow",
+   "lat": 55.75,
+   "lon": 37.62,
+   "source": "Business Upturn (TASS)",
+   "url": "https://businessupturn.com/world/kremlin-says-no-ukraine-peace-talks-agreed-before-year-end-despite-renewed-diplomatic-push/"
+  },
+  {
+   "id": "lb-protests-1207",
+   "date": "2026-12-07",
+   "domain": "diplo",
+   "theater": "levant",
+   "severity": 2,
+   "status": "reported",
+   "title": "Hezbollah supporters block Beirut airport road on a seventh day of protests",
+   "detail": "Hezbollah supporters blocked main roads in Beirut and the Bekaa Valley on Dec 7, the seventh day of protests against the cabinet's referral of a Hezbollah explosives case to a top court. The army sent commandos to reopen the airport highway after overnight clashes; flights ran normally. The prime minister says 80 security personnel have been hurt, and government sources say mediation has failed.",
+   "place": "Beirut",
+   "lat": 33.85,
+   "lon": 35.5,
+   "source": "The New Arab",
+   "url": "https://www.newarab.com/news/hezbollah-ramps-pressure-government-7th-day-protests"
+  },
+  {
+   "id": "oil-brent-1207",
+   "date": "2026-12-07",
+   "domain": "war",
+   "theater": "gulf",
+   "severity": 2,
+   "status": "reported",
+   "title": "Brent rises about 1% to near $92.68 on tanker attacks off the UAE",
+   "detail": "Brent crude rose about 1.15% to $92.68 a barrel on Dec 7 after Friday's close of $91.63, on reports of tankers struck near the UAE and a Houthi attack on a Saudi island power plant. Gains were limited by forecasts of an oil surplus and by Saudi Aramco cutting its January prices for Asian buyers.",
+   "place": "London, UK (pin nominal)",
+   "lat": 51.51,
+   "lon": -0.09,
+   "source": "Arbiterz",
+   "url": "https://arbiterz.com/oil-prices-today-brent-rises-to-92-68-wti-hits-84-06/"
+  },
+  {
+   "id": "cy-whi-1207",
+   "date": "2026-12-07",
+   "domain": "cyber",
+   "theater": "eastasia",
+   "severity": 2,
+   "status": "reported",
+   "title": "Japan's WHI Holdings postpones a $652 million share listing after a data leak",
+   "detail": "WHI Holdings postponed what was to be Japan's largest stock market listing of the year on Dec 7, a security roundup citing Bloomberg and Nikkei said. In November an intruder took 2,222 files on 10 client companies from a subsidiary, including salaries and medical records, and threatened to publish them by Dec 29.",
+   "place": "Tokyo (pin nominal)",
+   "lat": 35.68,
+   "lon": 139.76,
+   "source": "The CODEW",
+   "url": "https://www.thecodew.com/2026/12/cybersecurity-watch-december-7.html"
+  },
+  {
+   "id": "ai-chips-bis-1207",
+   "date": "2026-12-07",
+   "domain": "ai",
+   "theater": "other",
+   "severity": 2,
+   "status": "reported",
+   "title": "Report: US extends AI chip export licensing to Brazil, Indonesia and others",
+   "detail": "Dataconomy reported on Dec 7 that the US Commerce Department has extended licence requirements for advanced chips and rented computing power to countries including Brazil and Indonesia, to stop chips being passed on to China, and that Taiwan is weighing matching rules. The report names no document or official and gives no date for the action.",
+   "place": "Washington, DC (pin nominal)",
+   "lat": 38.9,
+   "lon": -77.03,
+   "source": "Dataconomy",
+   "url": "https://dataconomy.com/2026/12/07/us-expands-chip-export-curbs-as-taiwan-weighs-alignment/"
+  },
+  {
+   "id": "tw-adiz-1207",
+   "date": "2026-12-07",
+   "domain": "war",
+   "theater": "eastasia",
+   "severity": 1,
+   "status": "reported",
+   "title": "Taiwan counts three Chinese military aircraft and six navy ships in another quiet day",
+   "detail": "Taiwan's defence ministry counted three Chinese military aircraft sorties, six navy ships and two official ships in the 24 hours to 6 am on Dec 7. Two of the aircraft crossed the strait's median line into the northern part of Taiwan's air defence zone.",
+   "place": "Taiwan Strait (pin nominal)",
+   "lat": 24.6,
+   "lon": 119.9,
+   "source": "Tribune India (ANI)",
+   "url": "https://www.tribuneindia.com/news/adiz-intrusion/taiwan-detects-3-pla-aircraft-sorties-6-plan-vessels-near-its-territory"
+  },
+  {
+   "id": "sa-faisaliah-1206",
+   "date": "2026-12-06",
+   "domain": "war",
+   "theater": "redsea",
+   "severity": 4,
+   "status": "confirmed",
+   "title": "Houthi drone hits Riyadh's landmark Al Faisaliah Tower; no injuries reported",
+   "detail": "A drone flew low over Riyadh and exploded against the Al Faisaliah Tower on Dec 6, a Reuters reporter saw. Saudi civil defence reported limited damage and the coalition said early checks found no injuries. The Houthis claimed the strike as their answer to Saudi bombing of Sanaa, a day after naming the tower as a target.",
+   "place": "Al Faisaliah Tower, Riyadh",
+   "lat": 24.6906,
+   "lon": 46.6853,
+   "source": "Al Jazeera (Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+  },
+  {
+   "id": "ir-fogas-1206",
+   "date": "2026-12-06",
+   "domain": "war",
+   "theater": "gulf",
+   "severity": 3,
+   "status": "reported",
+   "title": "US aircraft disables an Angola-flagged tanker trying to run the Iran blockade",
+   "detail": "US Central Command said a US aircraft fired precision munitions to disable the tanker Fogas in the Gulf of Oman on Dec 6 after its crew ignored repeated orders, and released video. It said the ship had left an Iranian port and that no crew were hurt. By its count the US has turned back 166 ships and disabled seven since July.",
+   "place": "Gulf of Oman (pin nominal)",
+   "lat": 24.6,
+   "lon": 58.6,
+   "source": "Stars and Stripes",
+   "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/us-military-disables-commercial-tanker-23681995.html"
+  },
+  {
+   "id": "ir-f16-centcom-1206",
+   "date": "2026-12-06",
+   "domain": "war",
+   "theater": "gulf",
+   "severity": 3,
+   "status": "reported",
+   "title": "US says its F-16 was lost to mistaken targeting by another US aircraft",
+   "detail": "US Central Command said on Dec 6 that its preliminary assessment is that the F-16 pilot who ejected near Hormuz on Dec 4 was brought down by 'incorrect targeting' by another US aircraft. It said this happened while Iranian drones and missiles were threatening ships and US forces, that the pilot is in good condition and that a full investigation continues.",
+   "place": "Strait of Hormuz (pin nominal)",
+   "lat": 26.3,
+   "lon": 56.5,
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+  },
+  {
+   "id": "hormuz-khorfakkan-1206",
+   "date": "2026-12-06",
+   "domain": "war",
+   "theater": "gulf",
+   "severity": 3,
+   "status": "reported",
+   "title": "Tanker struck at anchor off the UAE's Khor Fakkan; fifth such attack in three days",
+   "detail": "The British maritime monitor UKMTO said an unknown projectile hit a tanker anchored 13 nautical miles east of Khor Fakkan on Dec 6; the crew were safe. It was the fifth incident off the UAE's east coast classed as an attack since Dec 4, one of which sent three crew to hospital. Hours later UKMTO reported a separate incident involving an LPG tanker and military forces off Sohar, Oman. No one has claimed the attacks.",
+   "place": "Off Khor Fakkan, UAE",
+   "lat": 25.35,
+   "lon": 56.6,
+   "source": "Arab News (AFP)",
+   "url": "https://www.arabnews.com/middle-east/unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451"
+  },
+  {
+   "id": "hormuz-mines-1206",
+   "date": "2026-12-06",
+   "domain": "war",
+   "theater": "gulf",
+   "severity": 3,
+   "status": "claimed",
+   "title": "Iran's army and Guards say two more tankers hit mines and burned near Hormuz",
+   "detail": "In separate statements on Dec 6, Iran's army said a tanker with its tracking off struck a mine and caught fire in the western Sea of Oman, and the Revolutionary Guards said another exploded on a mine in the strait's eastern sector. Neither named the ships or gave casualties, and AFP did not verify the claims. The US has said it cleared the main routes of mines.",
+   "place": "East of the Strait of Hormuz (pin nominal)",
+   "lat": 26.0,
+   "lon": 56.9,
+   "source": "Arab News (AFP)",
+   "url": "https://www.arabnews.com/middle-east/unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451"
+  },
+  {
+   "id": "cy-lges-1206",
+   "date": "2026-12-06",
+   "domain": "cyber",
+   "theater": "eastasia",
+   "severity": 3,
+   "status": "confirmed",
+   "title": "Cyberattack halts battery maker LG Energy Solution's factories worldwide",
+   "detail": "LG Energy Solution, a major maker of electric-car batteries, said it detected a cyberattack early on Dec 6 and shut its networks, stopping production at all its plants in South Korea, Poland, Canada, China, Indonesia and the US. Seven of 15 plants had restarted by Monday afternoon. South Korea's science ministry is investigating, including whether ransomware was involved; the company says a data leak is unlikely.",
+   "place": "Seoul (pin nominal)",
+   "lat": 37.52,
+   "lon": 126.93,
+   "source": "Korea Times",
+   "url": "https://www.koreatimes.co.kr/business/tech-science/20261207/lg-energy-solution-suspends-global-production-after-cyberattack"
+  },
+  {
+   "id": "cy-transnet-1206",
+   "date": "2026-12-06",
+   "domain": "cyber",
+   "theater": "other",
+   "severity": 3,
+   "status": "reported",
+   "title": "South Africa's port operator declares force majeure after malware stops five terminals",
+   "detail": "Transnet found malicious software in its terminal systems on Dec 4 and declared force majeure, a legal notice that it cannot meet contracts, on Dec 6 after container handling stopped at five terminals. Its ports chief said on Dec 7 that Durban's Pier 1 had restarted and all five should be running by day's end. A separately run Durban terminal handling about 46% of the country's containers was unaffected.",
+   "place": "Durban, South Africa",
+   "lat": -29.87,
+   "lon": 31.03,
+   "source": "TechCentral (Reuters)",
+   "url": "https://techcentral.co.za/transnet-expects-quick-recovery-from-malware-incident/289189/"
+  },
+  {
+   "id": "ai-altman-crypto-1206",
+   "date": "2026-12-06",
+   "domain": "ai",
+   "theater": "other",
+   "severity": 3,
+   "status": "reported",
+   "title": "OpenAI chief says US government will direct how AI's encryption findings are handled",
+   "detail": "Sam Altman said in a podcast posted Dec 6 that the US government has decided it will set the order of rollout and who sees what of AI firms' work on breaking encryption, and that this needs a closer partnership with the companies. He said he expects AI models worldwide to find serious flaws in current encryption but knows of no immediate crisis. Media reports say intelligence officials asked for a freeze on such work.",
+   "place": "San Francisco (pin nominal)",
+   "lat": 37.77,
+   "lon": -122.42,
+   "source": "Euronews (AFP)",
+   "url": "https://www.euronews.com/2026/12/07/should-governments-not-ai-companies-decide-how-to-deal-with-ais-threat-to-online-security"
+  },
+  {
+   "id": "ir-araghchi-1206",
+   "date": "2026-12-06",
+   "domain": "diplo",
+   "theater": "gulf",
+   "severity": 2,
+   "status": "reported",
+   "title": "Iran's foreign minister says reopening Hormuz is up to the US; 'there is no trust'",
+   "detail": "Abbas Araghchi told Al Araby TV on Dec 6 that the next move on restoring safe shipping through Hormuz lies entirely with Washington. He said Iran has little trust in US diplomacy but has not given up on talks and would negotiate if it saw real intent.",
+   "place": "Tehran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+  },
+  {
+   "id": "ir-drone-1206",
+   "date": "2026-12-06",
+   "domain": "war",
+   "theater": "gulf",
+   "severity": 2,
+   "status": "claimed",
+   "title": "Iran claims a US military drone was brought down near Qeshm; its accounts conflict",
+   "detail": "Iran's army said on Dec 6 that its electronic warfare units downed a US drone that sank south of Qeshm Island, while the Revolutionary Guards said earlier the same day that they took control of the same type of drone and landed it intact. The US had not commented in the Anadolu report.",
+   "place": "South of Qeshm Island (pin nominal)",
+   "lat": 26.55,
+   "lon": 55.9,
+   "source": "Express Tribune (Anadolu)",
+   "url": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
+  },
+  {
+   "id": "ai-amodei-pause-1206",
+   "date": "2026-12-06",
+   "domain": "ai",
+   "theater": "other",
+   "severity": 2,
+   "status": "reported",
+   "title": "Anthropic chief backs a global AI pause only if China joins and it can be verified",
+   "detail": "Dario Amodei wrote on Dec 6 that neither Anthropic nor the US industry should pause AI development alone, but that a worldwide, checkable pause including China would be right, while calling its odds very low. He said a slowdown through regulation, chip export controls and tighter lab security is more realistic.",
+   "place": "San Francisco (pin nominal)",
+   "lat": 37.77,
+   "lon": -122.42,
+   "source": "Tribune India (ANI)",
+   "url": "https://www.tribuneindia.com/news/business/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees"
+  },
+  {
+   "id": "ru-drones-1206",
+   "date": "2026-12-06",
+   "domain": "war",
+   "theater": "ukraine",
+   "severity": 2,
+   "status": "claimed",
+   "title": "Russia says it shot down 417 Ukrainian drones overnight, including near Moscow",
+   "detail": "Russia's defence ministry said it destroyed 417 Ukrainian drones overnight to Dec 6 over 12 regions, including the Moscow, Tver and Tula regions, and Crimea. The figure is not independently verified.",
+   "place": "Western Russia (pin nominal)",
+   "lat": 54.5,
+   "lon": 36.3,
+   "source": "TASS",
+   "url": "https://tass.com/defense/2230255"
+  },
+  {
+   "id": "pl-il20-1206",
+   "date": "2026-12-06",
+   "domain": "war",
+   "theater": "other",
+   "severity": 2,
+   "status": "reported",
+   "title": "Poland intercepts a Russian spy plane over the Baltic for the fourth time in a week",
+   "detail": "Poland's defence minister said Polish fighters intercepted a Russian Il-20 reconnaissance plane about 20 km northwest of the coastal town of Ustka on Dec 6. It did not enter Polish airspace but, he said, endangered other aircraft, then turned back. Similar intercepts were reported on three earlier days that week.",
+   "place": "Baltic Sea off Ustka, Poland",
+   "lat": 54.75,
+   "lon": 16.7,
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea"
+  },
+  {
+   "id": "cy-crypto-1205",
+   "date": "2026-12-05",
+   "domain": "cyber",
+   "theater": "other",
+   "severity": 4,
+   "status": "confirmed",
+   "title": "OpenAI and Anthropic confirm their AI found weaknesses in internet encryption",
+   "detail": "In a joint statement on Dec 5 the two firms said unreleased AI models at each had separately found mathematical weaknesses in widely used encryption, and that these are the findings behind the NSA's Dec 2 warning. They named no algorithm, said there is no immediate threat to the public and that the newest 'post-quantum' standards are unaffected, and are withholding details. Google said Chrome will stop trusting one common certificate type from Mar 15, 2027; a link is not confirmed.",
+   "place": "San Francisco (pin nominal)",
+   "lat": 37.77,
+   "lon": -122.42,
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+  },
+  {
+   "id": "ye-sabahah-1205",
+   "date": "2026-12-05",
+   "domain": "war",
+   "theater": "redsea",
+   "severity": 3,
+   "status": "reported",
+   "title": "Saudi strikes hit a fuel depot in Sanaa after an evacuation warning",
+   "detail": "Houthi-run TV said Saudi air strikes hit the Yemen Petroleum Company's Al-Sabahah fuel station in western Sanaa on the evening of Dec 5, after the coalition told civilians to leave the site; residents told Xinhua they heard loud blasts. A company source quoted by Houthi media said the tanks had been empty for over a year. No casualty figures were available.",
+   "place": "Al-Sabahah, Sanaa",
+   "lat": 15.35,
+   "lon": 44.15,
+   "source": "Hans India (IANS)",
+   "url": "https://www.thehansindia.com/news/international/yemens-houthis-report-saudi-airstrikes-on-fuel-facility-in-sanaa-1148880"
+  },
+  {
+   "id": "kp-sub-1205",
+   "date": "2026-12-05",
+   "domain": "nuclear",
+   "theater": "eastasia",
+   "severity": 2,
+   "status": "reported",
+   "title": "South Korean intelligence: North Korea's nuclear-powered submarine is nearly built",
+   "detail": "South Korea's Defense Intelligence Agency told a lawmaker that the 8,700-ton submarine North Korea says is nuclear-powered appears to be in the final stage of construction, Yonhap reported. It could not say whether a reactor is installed, and said Seoul and Washington are watching for Russian technical help.",
+   "place": "Sinpo, North Korea (pin nominal)",
+   "lat": 40.03,
+   "lon": 128.18,
+   "source": "The Defense Post (Yonhap)",
+   "url": "https://thedefensepost.com/2026/12/05/north-korea-nuclear-powered-submarine/"
+  },
+  {
+   "id": "sd-kordofan-1204",
+   "date": "2026-12-04",
+   "domain": "war",
+   "theater": "other",
+   "severity": 3,
+   "status": "reported",
+   "title": "Drone strike kills 23 civilians in Sudan's West Kordofan, rights group says",
+   "detail": "The Emergency Lawyers group said a drone hit a vehicle carrying people home from a social event in West Kordofan on the evening of Dec 4, killing 23, including five children and five women. The paramilitary RSF's administration blamed Sudan's army and put the toll at 30; the army did not comment and AFP could not verify the figures.",
+   "place": "West Kordofan, Sudan (pin nominal)",
+   "lat": 11.7,
+   "lon": 28.3,
+   "source": "Express Tribune (AFP)",
+   "url": "https://tribune.com.pk/story/2644273/drone-strike-kills-23-in-sudans-west-kordofan"
+  },
   {
    "id": "ru-redkino-1206",
    "date": "2026-12-06",
@@ -54,9 +504,9 @@
    "domain": "war",
    "theater": "levant",
    "severity": 3,
-   "status": "reported",
+   "status": "confirmed",
    "title": "Israel says it killed the head of Hamas's armed wing in a Gaza City air strike",
-   "detail": "Israel's military said an overnight strike on Gaza City killed Nafez Sabih, whom it called the fifth head of Hamas's military wing since the war began; Netanyahu and the defence minister said no Hamas leader is immune. Al Shifa hospital said it received six bodies and 10 wounded from a strike on an apartment. Hamas had not commented in The National's report. Gaza's health ministry counts 1,735 killed since the ceasefire of October 2025.",
+   "detail": "Israel's military said an overnight strike on Gaza City killed Nafez Sabih, whom it called the fifth head of Hamas's military wing since the war began. Hamas said the strike also killed three of its commanders, and a funeral for Sabih and the others was held in Gaza on Dec 6. Al Shifa hospital said it received six bodies and 10 wounded from a strike on an apartment.",
    "place": "Gaza City",
    "lat": 31.52,
    "lon": 34.45,
@@ -98,15 +548,15 @@
    "date": "2026-12-06",
    "domain": "diplo",
    "theater": "levant",
-   "severity": 2,
-   "status": "reported",
-   "title": "Eisenkot expected to declare he can form an Israeli government as deadline hits",
-   "detail": "Opposition leader Gadi Eisenkot's mandate to replace Netanyahu's caretaker government expires at midnight on Dec 6. Israeli media say he will declare he can form a government with 47 seats, with or without the ultra-Orthodox UTJ party, whose rabbis had not decided; six lawmakers who left Naftali Bennett's party have joined his. No declaration had been made when this was checked.",
+   "severity": 3,
+   "status": "confirmed",
+   "title": "Eisenkot says he has formed an Israeli government; parliament must vote by Dec 13",
+   "detail": "Opposition leader Gadi Eisenkot told President Herzog just before his midnight deadline on Dec 6 that he had formed an emergency minority government backed by 46 to 47 of parliament's 120 members, short of the 61 needed for a majority, with Arab-led parties expected to support it from outside. Parliament must vote by Dec 13; Israeli media say not before Thursday. Netanyahu stays caretaker prime minister until then and called a protest rally outside parliament.",
    "place": "Jerusalem",
    "lat": 31.78,
    "lon": 35.2,
-   "source": "Times of Israel",
-   "url": "https://www.timesofisrael.com/liveblog-december-06-2026/"
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
   },
   {
    "id": "lb-aoun-1206",
@@ -460,8 +910,8 @@
    "theater": "gulf",
    "severity": 4,
    "status": "confirmed",
-   "title": "US F-16 goes down near the Strait of Hormuz; pilot rescued, cause disputed",
-   "detail": "A US F-16 crashed near the Strait of Hormuz on Dec 4; the pilot ejected and was picked up by an unmanned US boat after less than an hour in the water. US Central Command says the cause is under investigation, while the Washington Post, citing a US official, said the Pentagon is treating it as a likely Iranian surface-to-air missile hit. Iranian state media first said Iran's air defences shot it down, then Iran's military command said another US jet hit it by mistake; Trump said it could have been a hit or a malfunction.",
+   "title": "US F-16 goes down near the Strait of Hormuz; pilot rescued, US now blames friendly fire",
+   "detail": "A US F-16 went down near the Strait of Hormuz on Dec 4; the pilot ejected and was picked up by an unmanned US boat. Early accounts conflicted: the Washington Post cited a US official pointing to an Iranian missile, and Iranian outlets first claimed a shoot-down. On Dec 6 US Central Command said its preliminary finding is 'incorrect targeting' by another US aircraft during Iranian drone and missile threats; the full investigation continues.",
    "place": "Strait of Hormuz, off Oman (pin nominal)",
    "lat": 26.2,
    "lon": 56.6,
@@ -536,7 +986,7 @@
    "severity": 3,
    "status": "reported",
    "title": "Australian grocer Woolworths says a database of about 14 million customers was accessed",
-   "detail": "Woolworths said on Dec 4 that attackers reached a database holding about 14 million Australian member and customer records, including names, birth dates, addresses, phone numbers and loyalty card numbers; it says card, bank and password data were not affected. The system is offline and regulators are informed. Rival Coles is investigating a separate incident.",
+   "detail": "Woolworths said on Dec 4 that attackers reached a database holding about 14 million Australian member and customer records, including names, birth dates, addresses, phone numbers and loyalty card numbers; it says card, bank and password data were not affected. On Dec 7 the company said a sample claimed to be its customer data had been published online and was not yet verified; Australia's ABC reported a seller offering 10.3 million records.",
    "place": "Sydney, Australia (pin nominal)",
    "lat": -33.87,
    "lon": 151.21,
@@ -2942,383 +3392,31 @@
    "lon": -77.0,
    "source": "Security Affairs",
    "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
-  },
-  {
-   "id": "ru-yefremov-1127",
-   "date": "2026-11-27",
-   "domain": "war",
-   "theater": "ukraine",
-   "severity": 3,
-   "status": "claimed",
-   "title": "Ukraine says it struck a Russian plant that makes fuel binder for Iskander missiles",
-   "detail": "Ukraine's General Staff said its forces, working with a partisan group, hit the Yefremov synthetic rubber plant in Russia's Tula region on the night of Nov 27; it says the plant's rubber binds the solid fuel in Iskander ballistic missiles. Damage is still being assessed and Russia has not confirmed the strike.",
-   "place": "Yefremov, Tula region, Russia",
-   "lat": 53.15,
-   "lon": 38.12,
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-ato/4189367-general-staff-confirms-strike-on-tula-factory-producing-fuel-for-iskander-missiles.html"
-  },
-  {
-   "id": "ua-nizhyn-1127",
-   "date": "2026-11-27",
-   "domain": "war",
-   "theater": "ukraine",
-   "severity": 3,
-   "status": "reported",
-   "title": "Russian strike on Nizhyn kills up to seven; one dead in Kharkiv",
-   "detail": "A daily war digest citing Ukrainian agencies first put the toll from a Russian attack on Nizhyn in Chernihiv region at three dead and seven injured. AP, citing Ukraine's emergency service on Nov 28, later gave seven killed and seven wounded there. An 86-year-old woman was killed in Kharkiv and eight people, three of them children, were hurt in nearby Pisochyn.",
-   "place": "Nizhyn, Chernihiv region, Ukraine",
-   "lat": 51.05,
-   "lon": 31.89,
-   "source": "The Wire Tap (Ukrinform) / AP",
-   "url": "https://thechrissampson.substack.com/p/ukraine-daily-november-28-2026-russia"
-  },
-  {
-   "id": "oman-bulker-1127",
-   "date": "2026-11-27",
-   "domain": "war",
-   "theater": "gulf",
-   "severity": 3,
-   "status": "reported",
-   "title": "US disables a cargo ship from Iran trying to run the blockade, the first since Nov 7",
-   "detail": "US Central Command said its forces fired on and disabled a bulk carrier that sailed from Bandar Abbas and tried to break the US blockade of Iranian ports, and released video. It is the sixth ship disabled since the blockade resumed in July and the first since Iran vowed to break it; the US says 158 other ships turned around when ordered. The ship was not named.",
-   "place": "Gulf of Oman (pin nominal)",
-   "lat": 24.8,
-   "lon": 58.6,
-   "source": "Iran International",
-   "url": "https://www.iranintl.com/en/202611274132"
-  },
-  {
-   "id": "hormuz-mines-1127",
-   "date": "2026-11-27",
-   "domain": "war",
-   "theater": "gulf",
-   "severity": 3,
-   "status": "claimed",
-   "title": "IRGC says another tanker exploded on a mine in Hormuz; no outside confirmation",
-   "detail": "Iran's Revolutionary Guard navy said one of two tankers taking an 'unauthorised route' through the strait on the morning of Nov 27 blew up on a naval mine and the other turned back; a day earlier it claimed two tankers hit mines north of Khasab. It named no ship. A regional news site reported that British shipping monitors had confirmed none of this month's mine claims and describe the incidents they do log as projectile strikes.",
-   "place": "Strait of Hormuz (pin nominal)",
-   "lat": 26.6,
-   "lon": 56.3,
-   "source": "House of Saud",
-   "url": "https://houseofsaud.com/iran-hormuz-tanker-mine-explosion-nov27/"
-  },
-  {
-   "id": "ye-turba-1127",
-   "date": "2026-11-27",
-   "domain": "war",
-   "theater": "redsea",
-   "severity": 3,
-   "status": "claimed",
-   "title": "Houthi media: Saudi strike on a house in Taiz province kills 11, mostly children",
-   "detail": "The Houthi-run Saba agency said a Saudi air raid on a residential building in Al-Turba, Taiz province, on Nov 27 killed 11 people, most of them children; the Houthi military spokesman claimed 104 Saudi raids across nine provinces in 24 hours. Saudi Arabia has not confirmed the Al-Turba strike. The Saudi-led coalition said it shot down a drone aimed at Riyadh the same day.",
-   "place": "Al-Turba, Taiz province, Yemen",
-   "lat": 13.21,
-   "lon": 44.12,
-   "source": "Dawn (agencies)",
-   "url": "https://www.dawn.com/news/2047553/saudis-bomb-yemen-after-refinery-hit"
-  },
-  {
-   "id": "gz-msf-1127",
-   "date": "2026-11-27",
-   "domain": "war",
-   "theater": "levant",
-   "severity": 3,
-   "status": "confirmed",
-   "title": "Israeli strike on a Doctors Without Borders clinic in Gaza City kills two guards",
-   "detail": "The medical charity Doctors Without Borders said an Israeli strike made a direct hit on its marked clinic in Gaza City, killing two watchmen and bringing its staff deaths in Gaza to 17. Israel's military confirmed killing the two men, called both Hamas operatives, said one commanded an artillery squad and said it did not target a medical facility. The charity disputes that account. The head of the World Health Organization called the strike unacceptable.",
-   "place": "Gaza City",
-   "lat": 31.52,
-   "lon": 34.45,
-   "source": "Al Jazeera",
-   "url": "https://aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff"
-  },
-  {
-   "id": "cy-cloudone-1127",
-   "date": "2026-11-27",
-   "domain": "cyber",
-   "theater": "other",
-   "severity": 3,
-   "status": "reported",
-   "title": "Reuters: hackers breached the US Air Force's main cloud computing platform",
-   "detail": "Security Affairs, relaying a Reuters report based on three sources, said intruders got into Cloud One, the Air Force's main cloud platform, in a breach found about a month ago. Software updates are blocked and a system migration is paused. Who did it and whether data was taken are unknown, and the Air Force declined to comment on the system's security.",
-   "place": "Washington, DC (pin nominal)",
-   "lat": 38.87,
-   "lon": -77.06,
-   "source": "Security Affairs",
-   "url": "https://securityaffairs.com/204136/security/air-force-cloud-one-breach-updates-blocked-migration-paused-scope-unknown.html"
-  },
-  {
-   "id": "cy-sap-1127",
-   "date": "2026-11-27",
-   "domain": "cyber",
-   "theater": "other",
-   "severity": 3,
-   "status": "reported",
-   "title": "Software giant SAP confirms a security incident; report says its code was altered",
-   "detail": "SAP, whose software runs accounting and supply chains at many large companies, confirmed suspicious activity in its IT systems and said it has found no sign that customer business data was reached. German magazine Der Spiegel reported that attackers stole employee access tokens and used them to change and copy source code, possibly with AI agents; SAP has not confirmed those details.",
-   "place": "Walldorf, Germany",
-   "lat": 49.29,
-   "lon": 8.64,
-   "source": "Security Affairs",
-   "url": "https://securityaffairs.com/204121/data-breach/sap-security-incident-stolen-tokens-raise-supply-chain-concerns.html"
-  },
-  {
-   "id": "ai-nvidia-shanghai-1127",
-   "date": "2026-11-27",
-   "domain": "ai",
-   "theater": "eastasia",
-   "severity": 3,
-   "status": "reported",
-   "title": "Bloomberg: restricted Nvidia AI hardware traced to a Shanghai site",
-   "detail": "An AI newsletter relaying a Bloomberg investigation said a top-end Nvidia server rack and another server were traced to a Shanghai site tied to Alice Huang, the figure at the centre of the company's chip-diversion scandal. Nvidia has not explained how the hardware got there. Chief executive Jensen Huang is due at a closed Senate interview on Dec 1 and a public banking committee hearing on Dec 3.",
-   "place": "Shanghai, China",
-   "lat": 31.23,
-   "lon": 121.47,
-   "source": "This is not Average (Bloomberg)",
-   "url": "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-27"
-  },
-  {
-   "id": "tw-adiz-1127",
-   "date": "2026-11-27",
-   "domain": "war",
-   "theater": "eastasia",
-   "severity": 3,
-   "status": "reported",
-   "title": "Taiwan detects 30 Chinese military aircraft on the eve of local elections",
-   "detail": "Taiwan's defence ministry said 30 Chinese military aircraft operated around the island with warships in a 'joint combat readiness patrol', and 26 crossed the Taiwan Strait's median line. Taiwan votes for mayors and county chiefs in all 22 cities and counties on Nov 28. China's defence ministry said a day earlier that 'reunification' cannot be stopped.",
-   "place": "Taiwan Strait (pin nominal)",
-   "lat": 24.5,
-   "lon": 119.5,
-   "source": "Reuters via WTAQ",
-   "url": "https://wtaq.com/2026/11/27/taiwan-candidates-campaign-for-key-local-elections-on-final-day/"
-  },
-  {
-   "id": "ua-drones-1127",
-   "date": "2026-11-27",
-   "domain": "war",
-   "theater": "ukraine",
-   "severity": 3,
-   "status": "reported",
-   "title": "Russia launches 155 drones overnight; hits recorded at 27 locations",
-   "detail": "Ukraine's air force said Russia launched 155 drones from the evening of Nov 26, 83 of them jet-powered, and that 110 were shot down or jammed, with hits at 27 locations. Local officials reported one person killed in Kryvyi Rih and damage to energy and rail sites in Vinnytsia, Zhytomyr and Kirovohrad regions. The figures are Ukraine's own.",
-   "place": "Kryvyi Rih, Ukraine (pin nominal)",
-   "lat": 47.91,
-   "lon": 33.39,
-   "source": "Interfax-Ukraine",
-   "url": "https://en.interfax.com.ua/news/general/1243228.html"
-  },
-  {
-   "id": "ai-china-compute-1127",
-   "date": "2026-11-27",
-   "domain": "ai",
-   "theater": "eastasia",
-   "severity": 3,
-   "status": "reported",
-   "title": "Report: Chinese AI firms delay models as US shuts off overseas chip access",
-   "detail": "South Korea's Seoul Economic Daily, compiling foreign reports, says Moonshot AI cancelled a $150 million deal for Nvidia chips hosted in Indonesia and Zhipu AI pushed its next model to 2027, after US rules closed off rented chips in Southeast Asia. It cites a US think tank's estimate that 46% of Chinese AI firms' computing relied on overseas or smuggled Nvidia chips.",
-   "place": "Beijing, China (pin nominal)",
-   "lat": 39.9,
-   "lon": 116.4,
-   "source": "Seoul Economic Daily",
-   "url": "https://en.sedaily.com/world/2026/11/27/china-loses-45-percent-of-ai-computing-power-as-us-tightens"
-  },
-  {
-   "id": "ai-gguf-1127",
-   "date": "2026-11-27",
-   "domain": "cyber",
-   "theater": "other",
-   "severity": 2,
-   "status": "reported",
-   "title": "Five booby-trapped AI model files found on Hugging Face after 2,428 downloads",
-   "detail": "A weekly AI roundup citing security firm Malspark said five malicious model files in the common GGUF format were found on Hugging Face, the main public library for AI models, and had been downloaded 2,428 times. The report is second-hand and the roundup does not say what the files did once loaded.",
-   "place": "Global (pin nominal)",
-   "lat": 40.71,
-   "lon": -74.0,
-   "source": "DEV Community (Malspark)",
-   "url": "https://dev.to/trillioniar_s_14a3c313e14/weekly-ai-news-roundup-the-week-ais-bills-hit-everyone-else-597i"
-  },
-  {
-   "id": "cy-fifa-1127",
-   "date": "2026-11-27",
-   "domain": "cyber",
-   "theater": "other",
-   "severity": 2,
-   "status": "reported",
-   "title": "FIFA confirms a cyberattack; hackers claim 12 GB of internal files",
-   "detail": "World football's governing body confirmed that attackers reached a limited set of personal and business information, without giving numbers. A group calling itself Handsome Boy Hacking Club claimed more than 12 GB including identity and immigration documents, which is unverified.",
-   "place": "Zurich, Switzerland",
-   "lat": 47.38,
-   "lon": 8.57,
-   "source": "Security Affairs",
-   "url": "https://securityaffairs.com/204100/data-breach/fifa-confirms-a-cyberattack-hackers-claim-12-gb-of-internal-files.html"
-  },
-  {
-   "id": "oil-brent-1127",
-   "date": "2026-11-27",
-   "domain": "war",
-   "theater": "gulf",
-   "severity": 2,
-   "status": "reported",
-   "title": "Brent crude ends the week near $96, up 3-4%; OPEC+ meets Sunday",
-   "detail": "One market report put Brent's Nov 27 settlement at $96.19 a barrel, up 4.4% for the week from $92.57 and ending three weeks of declines. Another, FinanceFeeds, gave $95.44 for the January contract, down 1.2% on the day and up 3.1% on the week. Both tied the weekly rise to the Hormuz tanker strikes and attacks on Saudi refineries. OPEC+ meets on Nov 29.",
-   "place": "Jazan, Saudi Arabia (pin nominal)",
-   "lat": 17.0,
-   "lon": 42.6,
-   "source": "HDFC Sky",
-   "url": "https://hdfcsky.com/news/brent-crude-jumps-4-4percent-to-96-19-as-hormuz-attacks-and-saudi-refinery-strike-end-three-week-losing-streak"
-  },
-  {
-   "id": "ee-alert-1127",
-   "date": "2026-11-27",
-   "domain": "war",
-   "theater": "other",
-   "severity": 2,
-   "status": "reported",
-   "title": "Estonia issues an air-threat warning for six counties; NATO jets scramble",
-   "detail": "Estonia's defence forces warned six southern and eastern counties of possible drone activity on Nov 27 and allied fighter jets took off, according to Estonian broadcaster ERR as relayed by the Kyiv Post. No drone inside Estonia has been confirmed in the reports seen.",
-   "place": "Tartu county, Estonia (pin nominal)",
-   "lat": 58.38,
-   "lon": 26.72,
-   "source": "Khanlist (Kyiv Post, ERR)",
-   "url": "https://khanlist.com/story/russian-drones-hit-ukraines-infrastructure-as-estonia-666c02f6"
-  },
-  {
-   "id": "ai-deepmind-1127",
-   "date": "2026-11-27",
-   "domain": "ai",
-   "theater": "other",
-   "severity": 2,
-   "status": "reported",
-   "title": "Report: Google DeepMind lets AI agents run some of its own AI experiments",
-   "detail": "An AI news digest citing The Decoder says Google DeepMind has given AI agents autonomous control of a share of the computing power used for experiments on its Gemini models, with training set up to keep the agents' reasoning reviewable. Its research chief said AI that improves itself without people remains distant.",
-   "place": "London, UK (pin nominal)",
-   "lat": 51.53,
-   "lon": -0.13,
-   "source": "wpnews (The Decoder)",
-   "url": "https://wpnews.pro/news/ai-news-november-27-2026-google-s-mcp-rails-lock-out-gmail-send-deepmind-agents"
-  },
-  {
-   "id": "ai-characterai-1127",
-   "date": "2026-11-27",
-   "domain": "ai",
-   "theater": "other",
-   "severity": 2,
-   "status": "reported",
-   "title": "Report: 42 US state attorneys general oppose sale of Character.AI chat logs",
-   "detail": "An AI news digest citing The Verge says 42 state attorneys general filed objections to the bankrupt chatbot company's plan to sell chat logs from 21 million US accounts, including 2.1 million belonging to minors, saying buyers would not have to honour privacy promises or let users delete their data.",
-   "place": "United States (pin nominal)",
-   "lat": 38.9,
-   "lon": -77.04,
-   "source": "wpnews (The Verge)",
-   "url": "https://wpnews.pro/news/ai-news-november-27-2026-google-s-mcp-rails-lock-out-gmail-send-deepmind-agents"
-  },
-  {
-   "id": "lv-ludza-1127",
-   "date": "2026-11-27",
-   "domain": "war",
-   "theater": "other",
-   "severity": 2,
-   "status": "reported",
-   "title": "Latvia issues a drone alert near the Russian border and launches an interceptor",
-   "detail": "Latvia's armed forces issued an air-threat alert for Ludza municipality at 2:30 am on Nov 27, scrambled NATO air-policing jets and launched a Latvian interceptor drone, which returned to base. The origin of the intruding drone was not identified. Estonia's alert for six counties followed hours later; its military reported no airspace violation.",
-   "place": "Ludza, Latvia",
-   "lat": 56.55,
-   "lon": 27.72,
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/latvia-and-estonia-scramble-interceptor-drone-and-nato-fighter-jets-amid-uav-threat/"
-  },
-  {
-   "id": "lb-talks-1127",
-   "date": "2026-11-27",
-   "domain": "diplo",
-   "theater": "levant",
-   "severity": 2,
-   "status": "reported",
-   "title": "Lebanon's PM says talks with Israel are on hold until Israel forms a government",
-   "detail": "Prime Minister Nawaf Salam told the AP that formal Lebanon-Israel talks are paused because of Israel's election last month and uncertainty over its next government, and denied they had collapsed. He said France is drafting a UN Security Council resolution so UN peacekeepers can keep clearing mines and monitoring after their mandate ends at year's end.",
-   "place": "Beirut, Lebanon",
-   "lat": 33.89,
-   "lon": 35.5,
-   "source": "Times of Israel (AP)",
-   "url": "https://timesofisrael.com/liveblog-november-27-2026"
-  },
-  {
-   "id": "ai-openai-apple-1127",
-   "date": "2026-11-27",
-   "domain": "ai",
-   "theater": "other",
-   "severity": 2,
-   "status": "reported",
-   "title": "OpenAI countersues Apple, accusing it of taking trade secrets",
-   "detail": "OpenAI filed a countersuit against Apple in a California federal court on Nov 27, alleging Apple misused its trade secrets and pressured hardware suppliers, according to Reuters as relayed by an AI newsletter. Apple denies it and sued OpenAI in July. These are allegations in court filings, not findings.",
-   "place": "San Francisco, California (pin nominal)",
-   "lat": 37.77,
-   "lon": -122.42,
-   "source": "Malpass (Reuters)",
-   "url": "https://malpass.co/top-ai-stories-2026-11-28/"
-  },
-  {
-   "id": "ai-japan-law-1127",
-   "date": "2026-11-27",
-   "domain": "ai",
-   "theater": "eastasia",
-   "severity": 2,
-   "status": "reported",
-   "title": "Japan outlines penalties and anti-hacking duties for advanced AI makers",
-   "detail": "A Japanese government panel outlined a draft amendment to the country's 2025 AI law that would add penalties, widen state powers and require makers of advanced AI to take measures against cyberattacks, Jiji Press reported as relayed by an AI newsletter. It is a draft outline that has not gone to parliament.",
-   "place": "Tokyo, Japan",
-   "lat": 35.68,
-   "lon": 139.69,
-   "source": "Sam on AI (Jiji Press)",
-   "url": "https://samonai.substack.com/p/ai-brief-november-28-2026"
   }
  ],
  "brief": {
-  "updated": "2026-12-06",
-  "bottom_line": "The two big wars ground on through the weekend without a major new turn. Russian bombs and drones killed at least 12 people across Ukraine on Saturday. Iran said five more oil tankers blew up near its coast, which nobody outside Iran has been able to confirm. There was real good news too: a nuclear plant in Ukraine is back on outside power after ten days on backup generators. Oil ended the week at about $92 a barrel, lower than the week before.",
+  "updated": "2026-12-07",
+  "bottom_line": "The wars widened a little over the weekend without a single decisive turn. A drone from Yemen hit a landmark tower in the middle of the Saudi capital, and five oil tankers have been attacked off the United Arab Emirates since Friday. Russian attacks killed seven people across Ukraine in a day, and Russia says no new peace talks are set. The newest story is about technology: the two leading AI companies confirmed that their systems found weaknesses in the codes that protect the internet, though they say there is no immediate danger. Oil is near $93 a barrel.",
   "items": [
    {
     "title": "The US and Israel are at war with Iran",
     "view": "gulf",
     "domain": "war",
-    "what": "The war started on February 28 and is in its tenth month. Iran is trying to choke off the Strait of Hormuz, and the US Navy is blocking Iran's ports and escorting ships. On Saturday Iran's Revolutionary Guards said five oil tankers exploded and burned in the strait. The news agency AP could not verify that. The US is still investigating why one of its F-16 fighter jets went down there on Friday. Officials told CBS News a mistaken hit by another US jet is being examined and an Iranian missile is not ruled out.",
-    "why": "Much of the world's oil and gas passes through the Strait of Hormuz. Less moving through means higher prices. One small opening: Iran's foreign minister met his Saudi counterpart on Saturday and said some talks with Gulf neighbors have begun.",
-    "watch": "What the US concludes brought the jet down, and whether a new Israeli government this week changes the odds of fresh strikes on Iran.",
+    "what": "The war started on February 28 and is in its tenth month. Iran is trying to choke off the Strait of Hormuz, and the US Navy is blocking Iran's ports. Since Friday, five tankers have been hit by unidentified projectiles off the east coast of the United Arab Emirates, a British shipping monitor says. On Sunday a US aircraft disabled a tanker that had left an Iranian port. The US also said the F-16 fighter jet it lost on Friday was hit by mistake by another US aircraft.",
+    "why": "Much of the world's oil and gas passes through the Strait of Hormuz. Attacks on tankers push up shipping costs and oil prices. Iran's foreign minister said on Sunday that the next move is up to the US.",
+    "watch": "Whether Israel and the US strike Iran again. On Monday Israel's defense minister spoke openly about a possible joint attack.",
     "sources": [
      {
-      "name": "AP (Siasat Daily)",
-      "url": "https://www.siasat.com/iran-claims-five-oil-tankers-exploded-in-strait-of-hormuz-3594438/"
+      "name": "Arab News (AFP)",
+      "url": "https://www.arabnews.com/middle-east/unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451"
      },
      {
-      "name": "Nation Thailand (CBS)",
-      "url": "https://www.nationthailand.com/news/world/40074334"
+      "name": "Stars and Stripes",
+      "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/us-military-disables-commercial-tanker-23681995.html"
      },
      {
-      "name": "House of Saud",
-      "url": "https://houseofsaud.com/saudi-iran-fm-doha-araghchi-faisal-december-2026/"
-     }
-    ]
-   },
-   {
-    "title": "Russia and Ukraine are hitting each other harder",
-    "view": "ukraine",
-    "domain": "war",
-    "what": "This war is in its fifth year. On Saturday Russian bombs killed four people in the southern city of Zaporizhzhia, and a drone hit a crowd at the city's Christmas tree, wounding two small children among others. Ukrainian officials counted at least 12 dead across the country that day, Reuters reported. Overnight into Sunday Russia sent 127 more drones; Ukraine says it stopped 117. Britain's spy chief said more than 600,000 Russian soldiers have been killed since 2022. Russia does not publish its losses.",
-    "why": "Ukraine is short of the Patriot missiles that can stop ballistic missiles, and says a paid-for batch is waiting on US approval. Last month three Russian missiles landed in Poland, a member of NATO, the alliance that includes the US.",
-    "watch": "Whether Russia agrees a date for peace talks. On Saturday the Kremlin said talks that include European countries could turn out to be useless.",
-    "sources": [
-     {
-      "name": "Euronews",
-      "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
-     },
-     {
-      "name": "AP (1News)",
-      "url": "https://www.1news.co.nz/2026/12/06/over-600000-russian-troops-killed-in-ukraine-uk-spy-agency-chief-says/"
-     },
-     {
-      "name": "Anews (Anadolu)",
-      "url": "https://www.anews.com.tr/diplomacy/2026/12/05/kremlin-says-ukraine-talks-with-eu-participation-could-be-useless"
+      "name": "ABC News",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
      }
     ]
    },
@@ -3326,21 +3424,43 @@
     "title": "A side war in Yemen is threatening Saudi oil",
     "view": "redsea",
     "domain": "war",
-    "what": "The Houthis, a militia in Yemen that Iran backs, are fighting Yemen's government and a group of countries led by Saudi Arabia. On Saturday the Houthis threatened two buildings in Riyadh, the Saudi capital, one of them belonging to the state oil company Aramco, and told airlines to stay out of Saudi airspace. The Saudi-led side said it bombed two missile launchers in Yemen and shot down a drone headed for Riyadh early on Sunday. Houthi media say Saudi air strikes killed at least eight people, four of them children. Neither account is independently checked.",
-    "why": "Saudi Arabia is one of the world's biggest oil producers. A wider war there puts that oil at risk and pulls in more countries.",
-    "watch": "Whether any Houthi strike on a Saudi oil site is confirmed, and whether Saudi Arabia answers the truce offer the Houthis sent on November 29.",
+    "what": "The Houthis, a militia in Yemen that Iran backs, are fighting Yemen's government and a group of countries led by Saudi Arabia. On Saturday Saudi jets bombed a fuel depot in Sanaa, Yemen's capital, which the Houthis hold. On Sunday a Houthi drone flew low over Riyadh, the Saudi capital, and exploded against the Al Faisaliah Tower, one of the city's best-known buildings. Saudi officials reported limited damage and no injuries. On Monday the Saudi-led side said the Houthis attacked a power plant on a Saudi island in the Red Sea.",
+    "why": "Saudi Arabia is one of the world's biggest oil producers. The Houthis have also named the Riyadh offices of the state oil company Aramco as a target. A wider war there puts that oil at risk and pulls in more countries.",
+    "watch": "Whether the Houthis carry out their threat against Aramco, and whether any strike on a Saudi oil site is confirmed.",
     "sources": [
      {
-      "name": "CGTN",
-      "url": "https://news.cgtn.com/news/2026-12-06/Saudi-led-coalition-Houthis-exchange-strikes-amid-rising-tensions-1SEatNY4Dvy/p.html"
+      "name": "Al Jazeera (Reuters)",
+      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
      },
      {
-      "name": "Express Tribune (Anadolu)",
-      "url": "https://tribune.com.pk/story/2644158/saudi-led-coalition-intercepts-houthi-drone-targeting-riyadh-region"
+      "name": "Anews (Anadolu)",
+      "url": "https://www.anews.com.tr/middle-east/2026/12/07/yemens-houthis-attack-power-plant-in-southwestern-saudi-arabia-coalition"
      },
      {
-      "name": "House of Saud",
-      "url": "https://houseofsaud.com/houthi-riyadh-drone-dec6/"
+      "name": "Hans India (IANS)",
+      "url": "https://www.thehansindia.com/news/international/yemens-houthis-report-saudi-airstrikes-on-fuel-facility-in-sanaa-1148880"
+     }
+    ]
+   },
+   {
+    "title": "Russia and Ukraine are hitting each other harder",
+    "view": "ukraine",
+    "domain": "war",
+    "what": "This war is in its fifth year. In the day to Monday morning, Russian attacks killed seven people and wounded 47 across Ukraine, local officials said. A bomb hit homes in the eastern town of Izium, killing two and wounding 11, five of them children. Overnight Russia sent 114 drones; Ukraine says it stopped 88. Others hit power stations, gas sites and railways. Russia said it shot down 210 Ukrainian drones the same night, a figure nobody has checked.",
+    "why": "Russia is targeting Ukraine's power and heating as winter sets in, which means blackouts for millions. The war also brushes against NATO, the alliance that includes the US: Poland, a member, intercepted a Russian spy plane near its coast four times this past week.",
+    "watch": "Whether Russia agrees a date for peace talks. On Monday the Kremlin said nothing has been arranged before the end of the year.",
+    "sources": [
+     {
+      "name": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/"
+     },
+     {
+      "name": "LB.ua",
+      "url": "https://en.lb.ua/news/2026/12/07/53262_overnight_russian_strikes_hit.html"
+     },
+     {
+      "name": "Business Upturn (TASS)",
+      "url": "https://businessupturn.com/world/kremlin-says-no-ukraine-peace-talks-agreed-before-year-end-despite-renewed-diplomatic-push/"
      }
     ]
    },
@@ -3348,21 +3468,65 @@
     "title": "Israel may get a new government while it keeps striking Gaza",
     "view": "levant",
     "domain": "war",
-    "what": "Israel has been run by a caretaker government under Prime Minister Benjamin Netanyahu. Opposition leader Gadi Eisenkot has until midnight on Sunday to show he can form a new one, and Israeli media expect him to say he can. Separately, Israel said an air strike in Gaza City overnight killed the head of the armed wing of Hamas, the Palestinian group it has fought in Gaza since 2023. A hospital there said it received six bodies. A ceasefire began in Gaza in October last year, but Israeli strikes have continued.",
+    "what": "Israel has been run by a caretaker government under Prime Minister Benjamin Netanyahu since an election on October 27. On Sunday night opposition leader Gadi Eisenkot, a former army chief, said he has formed a government. It has the backing of 46 or 47 of parliament's 120 members, so it will need Arab-led parties to support it from outside. Parliament must vote by December 13. Separately, an Israeli strike on a Gaza City apartment early Monday killed at least two people; local health officials said six. A ceasefire began in Gaza in October last year, but Israeli strikes have continued.",
     "why": "Who leads Israel matters for the bigger war with Iran. President Trump has said Israeli strikes on Iran would make sense once Israel has a new government.",
-    "watch": "Whether Eisenkot is sworn in this week, and what he says about Iran.",
+    "watch": "Whether Eisenkot wins the vote in parliament, expected Thursday at the earliest, and what he says about Iran.",
     "sources": [
      {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+     },
+     {
       "name": "Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog-december-06-2026/"
+      "url": "https://www.timesofisrael.com/liveblog_entry/katz-claims-eisenkot-rushed-to-declare-he-succeeded-in-forming-government-to-stave-off-israeli-us-attack-on-iran/"
      },
      {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/06/israel-says-it-killed-hamas-military-wing-chief-in-gaza-city-strike/"
+      "name": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-gaza-kills-two-wounds-several-others"
+     }
+    ]
+   },
+   {
+    "title": "Hackers hit hundreds of major websites, and AI is now doing the hacking",
+    "view": "world",
+    "domain": "cyber",
+    "what": "Two attacks this weekend stopped physical work, not just websites. LG Energy Solution, a South Korean company that makes batteries for electric cars, shut down all its factories worldwide on Sunday after a cyberattack; about half had restarted by Monday. In South Africa, malicious software stopped five container terminals at the country's ports, and the operator told customers it could not meet its contracts. It expects to be running again quickly. In Australia, the grocery chain Woolworths said a sample of what may be its stolen customer data has appeared online.",
+    "why": "Attacks like these can delay goods and raise costs far from where they happen. And when a company you use is broken into, your details can end up with scammers.",
+    "watch": "Use a different password for every account (a password app helps), turn on two-step login, install updates, and be wary of messages that ask you to click a link.",
+    "sources": [
+     {
+      "name": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20261207/lg-energy-solution-suspends-global-production-after-cyberattack"
      },
      {
-      "name": "Yahoo News (NewsNation)",
-      "url": "https://www.yahoo.com/news/politics/articles/trump-tells-newsnation-israel-strikes-041738455.html"
+      "name": "TechCentral (Reuters)",
+      "url": "https://techcentral.co.za/transnet-expects-quick-recovery-from-malware-incident/289189/"
+     },
+     {
+      "name": "The CODEW",
+      "url": "https://www.thecodew.com/2026/12/cybersecurity-watch-december-7.html"
+     }
+    ]
+   },
+   {
+    "title": "AI is moving faster than the rules for it",
+    "view": "usa",
+    "domain": "ai",
+    "what": "OpenAI and Anthropic, the two leading American AI companies, said on Saturday that AI systems they have not yet released each found weaknesses in the encryption that protects much of the internet. They say there is no immediate threat to the public, and they are keeping the details secret. OpenAI's chief said on Sunday that the US government will now decide how such findings are handled. Anthropic's chief said he would support a worldwide pause in AI development only if China joined and it could be checked, which he called very unlikely.",
+    "why": "Encryption is what keeps banking, shopping and private messages safe online. If AI can find flaws in it, the software everyone uses will need upgrading sooner than planned. Safety rules for AI itself are still mostly voluntary.",
+    "watch": "Keep your phone, computer and browser updated, since fixes arrive that way. Google's Chrome browser will stop trusting one common type of security certificate in March.",
+    "sources": [
+     {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+     },
+     {
+      "name": "Euronews (AFP)",
+      "url": "https://www.euronews.com/2026/12/07/should-governments-not-ai-companies-decide-how-to-deal-with-ais-threat-to-online-security"
+     },
+     {
+      "name": "Tribune India (ANI)",
+      "url": "https://www.tribuneindia.com/news/business/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees"
      }
     ]
    },
@@ -3370,17 +3534,17 @@
     "title": "Nuclear tensions are the highest in decades",
     "view": "world",
     "domain": "nuclear",
-    "what": "There was no nuclear test this week, and one real step back from danger. A large nuclear plant in Ukraine, held by Russia, was reconnected to outside electricity on Saturday evening after about ten days on backup diesel generators, the United Nations nuclear agency said. Russia now says the blast that killed five people at its main nuclear weapons research centre was gunpowder going off in an ordinary ammunition workshop, with no radiation released. Germany says it detected none.",
-    "why": "Nobody is saying a nuclear war is about to start. The concern is that the inspections, treaties and safety margins built up over 50 years are wearing away. On Saturday Iran's foreign minister said belonging to the main treaty against the spread of nuclear weapons had not protected Iran.",
-    "watch": "Whether the power line at the Zaporizhzhia plant stays connected, and what Iran says next about that treaty.",
+    "what": "There was no nuclear test or long-range missile test this week. A large nuclear plant in Ukraine, held by Russia, has been back on outside electricity since Saturday after about ten days on backup diesel generators. South Korea's military intelligence says North Korea is close to finishing a large submarine that it says is nuclear-powered, though nobody outside knows if a reactor is installed. Iran still does not let United Nations inspectors into its bombed nuclear sites.",
+    "why": "Nobody is saying a nuclear war is about to start. The concern is that the inspections, treaties and safety margins built up over 50 years are wearing away. Iran's foreign minister said on December 5 that belonging to the main treaty against the spread of nuclear weapons had not protected Iran.",
+    "watch": "What Iran says next about that treaty, and whether Israel and the US attack Iran's nuclear sites again.",
     "sources": [
+     {
+      "name": "The Defense Post (Yonhap)",
+      "url": "https://thedefensepost.com/2026/12/05/north-korea-nuclear-powered-submarine/"
+     },
      {
       "name": "Bytes Europe (IAEA)",
       "url": "https://www.byteseu.com/2570502/"
-     },
-     {
-      "name": "Axios",
-      "url": "https://www.axios.com/2026/12/04/russia-nuclear-accident-facility-incident-sarov"
      },
      {
       "name": "House of Saud",
@@ -3389,60 +3553,16 @@
     ]
    },
    {
-    "title": "Hackers hit hundreds of major websites, and AI is now doing the hacking",
-    "view": "world",
-    "domain": "cyber",
-    "what": "Reuters reported that a hacking group linked to Iran stole data from US county jails, including inmates' messages and recorded calls, and pushed a bomb threat onto the tablets inmates use. Officials confirmed the threat appeared at three jails, in Texas, Oklahoma and Iowa. Earlier in the week the food delivery company DoorDash said attackers used automated AI tools to take customer names, phone numbers and addresses, and the Australian grocery chain Woolworths said a database of about 14 million customer records was accessed.",
-    "why": "You can do everything right and still be exposed because a company or agency you deal with got compromised. Stolen contact details are then used for convincing scam messages.",
-    "watch": "Use a different password for every account (a password app helps), turn on two-step login, install updates, and be wary of messages that ask you to click a link.",
-    "sources": [
-     {
-      "name": "Al-Monitor (Reuters)",
-      "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-jails"
-     },
-     {
-      "name": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
-     },
-     {
-      "name": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
-     }
-    ]
-   },
-   {
-    "title": "AI is moving faster than the rules for it",
-    "view": "usa",
-    "domain": "ai",
-    "what": "Nvidia, which makes most AI chips, told US regulators on Friday that its quarterly report will be late. It said senior managers failed to report personal relationships as company rules require, and that it is rechecking some shipments in Taiwan against US export rules. Congress has reportedly agreed to add tighter limits on chip sales to China to the yearly defense budget law, but the text is not public and nothing is law yet. In China, a company called MiniMax showed a very large AI model built to run on Chinese-made chips.",
-    "why": "The most powerful AI depends on these chips, so who gets them shapes who leads in the technology. Safety rules for AI itself are still mostly voluntary.",
-    "watch": "Whether the chip limits survive into the final defense budget law, and what Nvidia's chief tells a closed hearing in Congress on December 10.",
-    "sources": [
-     {
-      "name": "Spokesman-Review (Reuters)",
-      "url": "https://www.spokesman.com/stories/2026/dec/04/nvidia-delays-quarterly-filing-admits-management-f/"
-     },
-     {
-      "name": "TrustTheBench (Bloomberg)",
-      "url": "https://trustthebench.com/news/congress-china-ai-chip-curbs-ndaa"
-     },
-     {
-      "name": "Mediasat (Bloomberg)",
-      "url": "https://mediasat.info/en/2026/12/04/minimax-unveils-m4-ai-model-built-for-huawei-chips-not-nvidia/"
-     }
-    ]
-   },
-   {
     "title": "China is flexing around Taiwan",
     "view": "eastasia",
     "domain": "war",
-    "what": "Taiwan governs itself, but China claims it and has not ruled out taking it by force. This weekend was quiet: Taiwan counted just two Chinese military aircraft and eight ships near the island in the day to Sunday morning, down from 23 aircraft the day before and 30 or more around Taiwan's local elections a week ago. Taiwan's president said on Saturday that spending more on defense is not a provocation. Earlier this week China flew what it called combat-readiness patrols between China and Japan, and Japan sent up fighter jets.",
+    "what": "Taiwan governs itself, but China claims it and has not ruled out taking it by force. It was another quiet day: Taiwan counted three Chinese military aircraft and six navy ships near the island in the day to Monday morning. That compares with 23 aircraft on Friday and 30 or more around Taiwan's local elections at the end of November. Last week China flew what it called combat-readiness patrols between China and Japan, and Japan sent up fighter jets.",
     "why": "Taiwan makes most of the world's most advanced computer chips. A blockade or war there would hit the global economy far harder than anything in the Middle East.",
     "watch": "Whether the daily aircraft counts climb again, and whether China follows its post-election statement on Taiwan with drills or trade pressure.",
     "sources": [
      {
-      "name": "OrissaPost (PTI)",
-      "url": "https://www.orissapost.com/taiwan-detects-chinese-military-aircraft-eight-vessels-around-island/"
+      "name": "Tribune India (ANI)",
+      "url": "https://www.tribuneindia.com/news/adiz-intrusion/taiwan-detects-3-pla-aircraft-sorties-6-plan-vessels-near-its-territory"
      },
      {
       "name": "Taipei Times (Reuters)",
@@ -3451,39 +3571,39 @@
     ]
    }
   ],
-  "worry": "Most of this will not reach your front door. The realistic ways it touches daily life are higher prices for gas and goods, and scams or outages from cyberattacks. Oil ended Friday at about $92 a barrel, lower than a week earlier but still more than 30% above where it was before the Iran war. Most Gulf oil is still getting out. Against that, tankers are still being hit, a US jet was lost near Iran, and there are reports that Israel's current leader wants large new strikes on Iran. The attacks in Ukraine were deadly but stayed inside Ukraine, and the nuclear plant there is back on normal power. If you use DoorDash or shop at Woolworths in Australia, expect scam messages that use your real name and address, and do not click their links. The low-odds, high-stakes scenarios are why governments recommend keeping a few days of water, food and medicine at home. The Readiness tab has the details.",
+  "worry": "Most of this will not reach your front door. The realistic ways it touches daily life are higher prices for gas and goods, and scams or outages from cyberattacks. Oil was about $92.68 a barrel on Monday, a little higher than Friday and still more than 30% above where it was before the Iran war. Most Gulf oil is still getting out. Against that, tankers are being hit almost daily, a drone reached the center of the Saudi capital, and Israeli officials are openly discussing new strikes on Iran. The attacks in Ukraine were deadly but stayed inside Ukraine. The encryption news sounds alarming, but the companies and the US government both say there is no immediate threat; the practical step is to keep your devices updated. If you shop at Woolworths in Australia or use DoorDash, expect scam messages that use your real details, and do not click their links. The low-odds, high-stakes scenarios are why governments recommend keeping a few days of water, food and medicine at home. The Readiness tab has the details.",
   "words": [
    [
     "Strait of Hormuz",
     "The narrow sea channel next to Iran that Gulf oil and gas tankers must pass through."
    ],
    [
-    "Revolutionary Guards",
-    "Iran's most powerful military force, separate from its regular army, which runs its own navy in the Gulf."
-   ],
-   [
-    "NATO",
-    "A defense alliance of 32 countries, including the US, Canada, Poland and most of Europe, that have promised to defend one another."
+    "Blockade",
+    "Using warships and aircraft to stop ships from reaching or leaving a country's ports."
    ],
    [
     "Houthis",
     "An armed group that controls much of Yemen, including its capital Sanaa, and is backed by Iran."
    ],
    [
-    "Ballistic missile",
-    "A missile that flies very high and comes down very fast, which makes it much harder to shoot down than a drone or a cruise missile."
+    "NATO",
+    "A defense alliance of 32 countries, including the US, Canada, Poland and most of Europe, that have promised to defend one another."
    ],
    [
-    "Patriot",
-    "A US-made air-defense system, one of the few that can stop ballistic missiles."
+    "Caretaker government",
+    "A government that stays in office with limited authority after an election until a new one is approved."
+   ],
+   [
+    "Encryption",
+    "The mathematical scrambling that keeps online banking, shopping and messages private."
+   ],
+   [
+    "Malicious software",
+    "A program planted on computers to damage them, lock them or steal from them; also called malware."
    ],
    [
     "Backup diesel generators",
     "Engines that make electricity on site when the outside power lines fail; a nuclear plant needs them to keep its fuel cool."
-   ],
-   [
-    "AI chips",
-    "The specialized computer processors needed to build and run AI programs; Nvidia makes most of them."
    ]
   ]
  }
